@@ -2,7 +2,7 @@ FROM python:3.14-alpine
 
 WORKDIR /app
 
-RUN pip install 
+RUN pip install flask
 
 
 # скопировать все файлы из рабочей папки (web-site) в папку app
